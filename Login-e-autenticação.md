@@ -19,7 +19,6 @@ https://portal.emissornf3.com.br/api/v2/login
 **Retorno esperado em caso de sucesso:**
 
 `{
-
     "token_request": "MSNjb250YXRvQGVtaXNzb3JuZjMuY29tLmJy",
 
     "token": {
@@ -27,5 +26,4 @@ https://portal.emissornf3.com.br/api/v2/login
     },
 
     "success": true
-
 }`
