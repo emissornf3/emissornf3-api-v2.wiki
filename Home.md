@@ -1,5 +1,16 @@
 
 ## Bem-vindos à documentação da **API** do **Emissor NF3**.
 
+![Emissor NF3](http://emissornf3.com.br/assets/img/logo_main.png)
+
 A documentação aplica-se a versão 2.0. Versão disponível também no acesso via web.
 
+
+Abaixo seguem as funcionalidades disponíveis para chamada via API Rest:
+
+* Consulta dos dados da assinatura em vigor
+* Emissão de Nota Fiscal de Serviço
+* Cancelamento de Nota Fiscal de Serviço
+* Emissão de Nota Fiscal de produto
+* Edição/Correção de Nota Fiscal de produto
+* Cancelamento de Nota Fiscal de Produto
