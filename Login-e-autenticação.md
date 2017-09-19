@@ -9,6 +9,10 @@ https://portal.emissornf3.com.br/api/v2/login
 * password
 
 
+***
+
+
+
 **Exemplo de requisição:**
 
 `{
@@ -16,14 +20,28 @@ https://portal.emissornf3.com.br/api/v2/login
 	"password": "sua_senha"
 }`
 
+
+***
+
+
 **Retorno esperado em caso de sucesso:**
 
-`{
-    "token_request": "MSNjb250YXRvQGVtaXNzb3JuZjMuY29tLmJy",
+
+    "token_request": "chave_acesso_empresa_logada",
 
     "token": {
-        "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEsImlzcyI6Imh0dHBzOi8vcG9ydGFsLmVtaXNzb3JuZjMuY29tLmJyL2FwaS92Mi9sb2dpbiIsImlhdCI6MTUwNTgzODAzMywiZXhwIjoxNTA1ODQxNjMzLCJuYmYiOjE1MDU4MzgwMzMsImp0aSI6IlhIQWN1U1BSeDd0MlVjeXoifQ.JR7J8wOa82nZ4nftnc9Fsyk2_Z3U-DH3wOqUh35ITfo"
+        "token": "token_temporario_acesso_api"
     },
 
     "success": true
-}`
+
+****token_request:**** será retornado uma chave de acesso para o usuário, realizar as demais requisições no sistema (todas as outras funções necessitam que token_request esteja informado entre os parâmetros).
+
+****token->token:**** contém um token temporário de autenticação, que permite realizar requisições na API, durante prazo de 60 minutos. Deverá ser informado através da variável "Authorization" do cabeçalho, nas demais requisições. Exemplo: Authorization = Bearer 1234567890asdfghjkl
+
+****success:**** deverá retornar "true" indicando sucesso.
+
+
+***
+
+
