@@ -37,8 +37,8 @@ https://portal.emissornf3.com.br/api/v2/nf-servicos/cancel
 **Retorno esperado em caso de sucesso:**
 
 
-    "success": false,
-    "log": "- Motivo do cancelamento não informado"
+    "success": true,
+    "log": "NFS cancelada com sucesso!"
 
     
 
