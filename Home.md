@@ -8,7 +8,7 @@ A documentação aplica-se a versão 2.0. Versão disponível também no acesso 
 
 Abaixo seguem as funcionalidades disponíveis para chamada via API Rest:
 
-* [Login](https://github.com/emissornf3/emissornf3-api-v2/wiki/Login-e-autentica%C3%A7%C3%A3o)
+* [Login e autenticação](https://github.com/emissornf3/emissornf3-api-v2/wiki/Login-e-autentica%C3%A7%C3%A3o)
 * Consulta dos dados da assinatura em vigor
 * Emissão de Nota Fiscal de Serviço
 * Cancelamento de Nota Fiscal de Serviço
