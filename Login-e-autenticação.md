@@ -35,13 +35,23 @@ https://portal.emissornf3.com.br/api/v2/login
 
     "success": true
 
+****success:**** deverá retornar "true" indicando sucesso.
+
 ****token_request:**** será retornado uma chave de acesso para o usuário, realizar as demais requisições no sistema (todas as outras funções necessitam que token_request esteja informado entre os parâmetros).
 
 ****token->token:**** contém um token temporário de autenticação, que permite realizar requisições na API, durante prazo de 60 minutos. Deverá ser informado através da variável "Authorization" do cabeçalho, nas demais requisições. Exemplo: Authorization = Bearer 1234567890asdfghjkl
 
-****success:**** deverá retornar "true" indicando sucesso.
-
 
 ***
+
+**Exemplo de retorno sem sucesso:**
+
+
+    "success": false,
+
+    "code": 12,
+
+    "log": "E-mail ou senha inválida"
+
 
 
