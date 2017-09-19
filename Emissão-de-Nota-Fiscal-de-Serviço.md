@@ -1,4 +1,9 @@
 
+**Pré-requisitos:**
+
+Acessar o portal com o e-mail de acesso e senha e navegar até a tela de configurações de notas de serviço (disponível em https://portal.emissornf3.com.br/configuracoes/nf/servicos). 
+Ao acessar a tela informada, o usuário deve indicar qual layout de NFS será utilizado, indicar alíquota de ISS padrão, alíquota de tributação padrão e também informar o próximo número de RPS (que será incrementado a cada emissão de nota fiscal).
+
 
 **URL de requisição:**
 https://portal.emissornf3.com.br/api/v2/nf-servicos/add
@@ -86,13 +91,31 @@ https://portal.emissornf3.com.br/api/v2/nf-servicos/add
 **Retorno esperado em caso de sucesso:**
 
 
+    "success": true,
+    "log": "Nota fiscal emitida com sucesso! Nº da NFS: 1324",
+    "nfServico": {
+        "xml_assign": "xml assinado da nota fiscal",
+        "xml_return": "xml de retorno da prefeitura",
+        "nf_numero": "1234",
+        "nf_codigo_verificacao": "ABCD1234",
+        "nf_print": "https://nfe.prefeitura.sp.gov.br/contribuinte/notaprint.aspx?ccm=sua-inscricao-municipal&nf=1234&cod=ABCD1324"
+    }
+
     
 
 ****success:**** deverá retornar "true" indicando sucesso.
 
 ****log:**** Log de retorno da API.
 
+****nfServico->xml_assign:**** XML assinado e enviado para validação do webservice da respectiva prefeitura.
 
+****nfServico->xml_return:**** XML de retorno da prefeitura
+
+****nfServico->nf_numero:**** número gerado pela respectiva prefeitura para a nota fiscal
+
+****nfServico->nf_codigo_verificacao:**** código de verificação gerado pela prefeitura
+
+****nfServico->nf_print:**** URL para acesso à impressão da nota fiscal
 
 ***
 
