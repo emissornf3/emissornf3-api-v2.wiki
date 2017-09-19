@@ -8,6 +8,7 @@ A documentação aplica-se a versão 2.0. Versão disponível também no acesso 
 
 Abaixo seguem as funcionalidades disponíveis para chamada via API Rest:
 
+* Login
 * Consulta dos dados da assinatura em vigor
 * Emissão de Nota Fiscal de Serviço
 * Cancelamento de Nota Fiscal de Serviço
