@@ -1,4 +1,3 @@
-## Login e autenticação
 
 **URL de requisição:**
 https://portal.emissornf3.com.br/api/v2/login
