@@ -50,7 +50,7 @@ https://portal.emissornf3.com.br/api/v2/assinatura/consulta
 
 ****success:**** deverá retornar "true" indicando sucesso.
 
-****valido_ate:**** Data e hora que a assinatura expira.
+****valido_ate:**** Data e hora em que a assinatura expira.
 
 ****valor_pago:**** Valor pago ao realizar a contratação do plano referente a assinatura em vigor.
 
